@@ -1,0 +1,13 @@
+# MHR PeopleSnapshot-corrected
+# for overwrite splatting_avatar.yaml
+dataset:
+  frameset_type: mhr_people_snapshot
+  mhr_faces_path: mesh_models/mhr/mhr_faces.npy
+  train_step: 4
+  test_step: 4
+
+model:
+  with_mesh_scaling: False
+
+optim:
+  lambda_scaling: 1.0
